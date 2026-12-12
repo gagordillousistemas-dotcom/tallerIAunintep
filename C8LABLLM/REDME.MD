@@ -1,4 +1,5 @@
-1. Análisis general del código
+
+Análisis general del código
 El script usa PyTorch para mostrar la evolución desde las redes recurrentes por diferentes técnicas que buscan eficiencia en los modelos de lenguaje, se ejecuta con datos aleatorios e ilustra propiedades matemáticas y dimensiones, importante mencionar que no se entrena ningún módelo
 
 Como tal el codigo ejecuta tres funciones ejemplo_desvanecimiento_rnn(), ejemplo_atencion_paralela() y ejemplo_eficiencia_computacional(), a su vez tambien implementa la auto-atención multicabeza con la clase MultiHeadAttention y añade una adapatación de bajo rango a una capa líneal con la clase  LoRALinear.
